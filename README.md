@@ -19,7 +19,7 @@ python -m forensic_lens.gui
 
 On Windows you can also launch `Start_ForensicLens.bat`. In the desktop app select
 **载入示例** (load sample), **开始分析** (run), then **打开报告** (open report)
-or **打开结果目录** (open output). [中文使用说明](使用说明.md)
+or **打开结果目录** (open output).
 
 ### CLI
 
